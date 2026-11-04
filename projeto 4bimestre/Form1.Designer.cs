@@ -43,11 +43,11 @@
             this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
             this.lblTitulo.Location = new System.Drawing.Point(16, 12);
             this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.Size = new System.Drawing.Size(367, 37);
+            this.lblTitulo.Size = new System.Drawing.Size(296, 30);
             this.lblTitulo.TabIndex = 13;
             this.lblTitulo.Text = "Processamento de imagens";
             this.lblTitulo.Click += new System.EventHandler(this.lblTitulo_Click);
-            //
+            // 
             // btnProcessar
             // 
             this.btnProcessar.Location = new System.Drawing.Point(890, 16);
@@ -63,7 +63,7 @@
             this.lblStatus.AutoSize = true;
             this.lblStatus.Location = new System.Drawing.Point(20, 52);
             this.lblStatus.Name = "lblStatus";
-            this.lblStatus.Size = new System.Drawing.Size(472, 20);
+            this.lblStatus.Size = new System.Drawing.Size(377, 15);
             this.lblStatus.TabIndex = 11;
             this.lblStatus.Text = "Clique em Processar imagens para gerar os resultados em C:\\Imagens.";
             // 
@@ -73,7 +73,7 @@
             this.lblColorida.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.lblColorida.Location = new System.Drawing.Point(20, 84);
             this.lblColorida.Name = "lblColorida";
-            this.lblColorida.Size = new System.Drawing.Size(171, 20);
+            this.lblColorida.Size = new System.Drawing.Size(133, 15);
             this.lblColorida.TabIndex = 10;
             this.lblColorida.Text = "1. Composição colorida";
             // 
@@ -94,7 +94,7 @@
             this.lblBrilho.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.lblBrilho.Location = new System.Drawing.Point(430, 84);
             this.lblBrilho.Name = "lblBrilho";
-            this.lblBrilho.Size = new System.Drawing.Size(101, 20);
+            this.lblBrilho.Size = new System.Drawing.Size(78, 15);
             this.lblBrilho.TabIndex = 9;
             this.lblBrilho.Text = "2. Brilho +85";
             // 
@@ -115,7 +115,7 @@
             this.lblCinza.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.lblCinza.Location = new System.Drawing.Point(20, 354);
             this.lblCinza.Name = "lblCinza";
-            this.lblCinza.Size = new System.Drawing.Size(119, 20);
+            this.lblCinza.Size = new System.Drawing.Size(93, 15);
             this.lblCinza.TabIndex = 8;
             this.lblCinza.Text = "3. Tons de cinza";
             // 
@@ -136,7 +136,7 @@
             this.lblBinaria.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.lblBinaria.Location = new System.Drawing.Point(430, 354);
             this.lblBinaria.Name = "lblBinaria";
-            this.lblBinaria.Size = new System.Drawing.Size(143, 20);
+            this.lblBinaria.Size = new System.Drawing.Size(110, 15);
             this.lblBinaria.TabIndex = 7;
             this.lblBinaria.Text = "4. Binária | T = 126";
             // 
@@ -157,7 +157,7 @@
             this.lblRotacao.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.lblRotacao.Location = new System.Drawing.Point(840, 84);
             this.lblRotacao.Name = "lblRotacao";
-            this.lblRotacao.Size = new System.Drawing.Size(142, 20);
+            this.lblRotacao.Size = new System.Drawing.Size(110, 15);
             this.lblRotacao.TabIndex = 6;
             this.lblRotacao.Text = "5. Cinza transposta";
             // 
@@ -174,7 +174,7 @@
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1120, 630);
             this.Controls.Add(this.picRotacao);
@@ -194,6 +194,7 @@
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Projeto 4º bimestre - Processamento de imagens";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Resize += new System.EventHandler(this.Form1_Resize);
             ((System.ComponentModel.ISupportInitialize)(this.picColorida)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.picBrilho)).EndInit();
