@@ -68,8 +68,6 @@ namespace projeto_4bimestre
             quadro.Load(caminho);
         }
 
-        int larguraOriginal = 1120;
-        int alturaOriginal = 630;
 
         private void Form1_Resize(object sender, EventArgs e)
         {
